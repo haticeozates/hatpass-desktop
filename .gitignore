@@ -1,0 +1,22 @@
+# Build output
+target/
+build/
+*.class
+
+# Local application data, receipts and reports
+data/
+*.ser
+*.pre-migration-*
+*.unreadable-*
+receipts/
+reports/
+*.csv
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
